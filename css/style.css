@@ -17,7 +17,8 @@ main {
   flex: 1;
 }
 
-#contenuto {
+#contenuto,
+#progetti {
   scroll-margin-top: 5rem;
 }
 
@@ -260,12 +261,11 @@ h2 {
 }
 
 .projects {
-  display: flex;
-  flex-wrap: wrap;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 21rem), 1fr));
   gap: 1.25rem;
 }
 .projects .project {
-  flex: 1 1 260px;
   display: flex;
   flex-direction: column;
   gap: 0.5rem;
